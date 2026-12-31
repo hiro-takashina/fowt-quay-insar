@@ -37,3 +37,7 @@ Every processing folder has one subfolder per case and one file per track:
 `bash util/figures/tools/collect_data.sh <02_InSAR root>` copies the products they read into `data/`; Figs. 7,
 10, 12 and 13 also need the cropped stacks, SARvey inputs and EGMS extracts under `$WES_WORK` (default `/home/hiro/data`).
 The input stacks and products are not in this repository.
+
+## License
+
+MIT, see `LICENSE`.
