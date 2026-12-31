@@ -1,0 +1,46 @@
+{
+  "tag": "T147_egms25",
+  "case": "px125x500",
+  "description": "125 x 500 px radar box on the quay",
+  "polygon": {
+    "shape": "radar-grid box",
+    "box_rows_cols_inclusive": [
+      314,
+      438,
+      15510,
+      16009
+    ],
+    "source": "/mnt/c/Users/hiriyukt/Documents/02_InSAR/05_processed_outputs/parameter_assessment/aoi1k/px125x500_outlines.json",
+    "side_m": [
+      1866.42045319572,
+      1725.379978739381
+    ],
+    "bbox_m": [
+      1866.42045319572,
+      1725.379978739381
+    ]
+  },
+  "grid": [
+    1510,
+    26177
+  ],
+  "kept_px_full": 62500,
+  "kept_px_miaplpy": 62500,
+  "outside_miaplpy_box": 0,
+  "miaplpy_window_y0y1x0x1": [
+    176,
+    524,
+    14996,
+    16226
+  ],
+  "max_abs_dlat_deg": 0.0,
+  "max_abs_dlon_deg": 0.0,
+  "aoi_rows": [
+    314,
+    438
+  ],
+  "aoi_cols": [
+    15510,
+    16009
+  ]
+}

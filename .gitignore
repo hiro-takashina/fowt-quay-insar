@@ -1,0 +1,9 @@
+inputs_*/
+outputs_*/
+*.h5
+*.part
+bursts/
+4_egms/data/
+.ipynb_checkpoints/
+data/
+__pycache__/

@@ -1,0 +1,13 @@
+# Download environment: ASF burst search and download, burst to SAFE, precise orbits.
+# Kept apart from insar because burst2safe and asf_search pull a newer Python stack.
+name: s1burst
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - burst2safe=2.0.3
+  - asf_search
+  - requests
+  - pip
+  - pip:
+      - sentineleof==0.13.0

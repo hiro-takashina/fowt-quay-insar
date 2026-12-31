@@ -1,0 +1,48 @@
+{
+  "T147_asmx": {
+    "box": [
+      313,
+      437,
+      15522,
+      16021
+    ],
+    "side_m": [
+      1734.1489513852491,
+      1761.232917749905
+    ],
+    "shift_rows_cols": [
+      7,
+      -28
+    ],
+    "rms_m": 3.8076206879043957,
+    "grid": [
+      1507,
+      25359
+    ],
+    "from": "px125x500_outlines.json[T147] on isce_T147_asm",
+    "method": "whole-pixel shift, least squares on lat/lon over the box"
+  },
+  "T125_asmx": {
+    "box": [
+      855,
+      979,
+      4782,
+      5281
+    ],
+    "side_m": [
+      1737.1624336676352,
+      1979.0933516636426
+    ],
+    "shift_rows_cols": [
+      -1,
+      172
+    ],
+    "rms_m": 6.210015851400275,
+    "grid": [
+      1517,
+      26662
+    ],
+    "from": "px125x500_outlines.json[T125] on isce_T125_asm",
+    "method": "whole-pixel shift, least squares on lat/lon over the box"
+  }
+}

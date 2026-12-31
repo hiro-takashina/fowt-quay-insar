@@ -1,0 +1,34 @@
+# Main environment: ISCE2, MiaplPy, SARvey, MintPy, everything StaMPS calls, and the figure scripts.
+# insar_lock.yml is the full export of the environment the paper was run in (versions pinned).
+name: insar
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - isce2=2.6.5
+  - mintpy=1.6.4
+  - snaphu
+  - gdal
+  - numpy<2
+  - cython
+  - c-compiler
+  - gxx
+  - make
+  - tcsh            # StaMPS scripts
+  - git
+  - pip
+  - dem_stitcher    # make_dem.py
+  - rasterio
+  - geopandas
+  - cartopy
+  - pyproj
+  - shapely
+  - h5py
+  - scipy
+  - pandas
+  - matplotlib
+  - jupyterlab
+  - pip:
+      # both are installed from git (versions used: SARvey 1.3.0, MiaplPy 0.2.1); install.sh does this
+      # after the conda solve because MiaplPy needs --no-build-isolation
+      - cmcrameri

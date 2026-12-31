@@ -1,0 +1,17 @@
+# ISCE2 to StaMPS input, pln T37 monitoring. Copy to an empty folder as "input_file" and set the four paths.
+# Comments must not repeat a key name, because the bridge scripts search the whole file for each key.
+source_data              slc_stack
+slc_stack_path           /path/to/isce_stack/merged/SLC
+slc_stack_reference      20251103
+slc_stack_geom_path      /path/to/isce_stack/merged/geom_reference
+# one file per date pair with only the "Bperp (average)" number of the topsStack baseline file
+slc_stack_baseline_path  /path/to/isce_stack/baselines_stamps
+lambda                   0.055465763
+# multilooking of the quicklook images only
+range_looks              4
+aspect_ratio             5
+slc_suffix               .full
+geom_suffix              .full
+overwrite                n
+# study area, written by util/make_stamps_mask.py
+maskfile                 /path/to/aoi_mask.bin

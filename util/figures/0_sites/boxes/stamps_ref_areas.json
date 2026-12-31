@@ -1,0 +1,128 @@
+{
+ "T132_asm": {
+  "site": "pln",
+  "stamps_product": "pln_T132_asm_px125x500",
+  "sarvey_product": "T132_asm_pub25_crop125_dam_apson_p90_net3_pl",
+  "ref_centre_lonlat": [
+   3.05748,
+   43.013439
+  ],
+  "ref_radius_m": 150.0,
+  "quay_distance_m": 510.0,
+  "n_stamps": 253,
+  "n_sarvey": 1241,
+  "stamps_peak_mean_ref": 3.75,
+  "sarvey_peak": -0.15,
+  "stamps_median_in_area_mean_ref": 3.66,
+  "stamps_sd_in_area": 1.04,
+  "sarvey_median_in_area": -0.22,
+  "sarvey_sd_in_area": 0.85,
+  "sarvey_share_in_peak_bins": 0.51,
+  "sarvey_share_in_peak_bins_crop": 0.34
+ },
+ "T37_asm": {
+  "site": "pln",
+  "stamps_product": "pln_T37_asm_px125x500",
+  "sarvey_product": "T37_asm_pub25_crop125_dam_apson_p90_net3_pl",
+  "ref_centre_lonlat": [
+   3.055674,
+   43.011565
+  ],
+  "ref_radius_m": 150.0,
+  "quay_distance_m": 765.0,
+  "n_stamps": 136,
+  "n_sarvey": 693,
+  "stamps_peak_mean_ref": 2.64,
+  "sarvey_peak": -0.01,
+  "stamps_median_in_area_mean_ref": 2.59,
+  "stamps_sd_in_area": 1.04,
+  "sarvey_median_in_area": -0.04,
+  "sarvey_sd_in_area": 0.99,
+  "sarvey_share_in_peak_bins": 0.59,
+  "sarvey_share_in_peak_bins_crop": 0.39
+ },
+ "T147_asm": {
+  "site": "ferrol",
+  "stamps_product": "ferrol_T147_asm_px125x500",
+  "sarvey_product": "T147_asm_pub25_crop125_dam_apson_p90_net3_pl",
+  "ref_centre_lonlat": [
+   -8.329128,
+   43.469466
+  ],
+  "ref_radius_m": 150.0,
+  "quay_distance_m": 627.0,
+  "n_stamps": 41,
+  "n_sarvey": 387,
+  "stamps_peak_mean_ref": 0.64,
+  "sarvey_peak": -0.09,
+  "stamps_median_in_area_mean_ref": 0.49,
+  "stamps_sd_in_area": 0.81,
+  "sarvey_median_in_area": -0.18,
+  "sarvey_sd_in_area": 0.83,
+  "sarvey_share_in_peak_bins": 0.2,
+  "sarvey_share_in_peak_bins_crop": 0.13
+ },
+ "T125_asm": {
+  "site": "ferrol",
+  "stamps_product": "ferrol_T125_asm_px125x500",
+  "sarvey_product": "T125_asm_pub25_crop125_dam_apson_p90_net3_pl",
+  "ref_centre_lonlat": [
+   -8.332229,
+   43.467284
+  ],
+  "ref_radius_m": 150.0,
+  "quay_distance_m": 562.0,
+  "n_stamps": 30,
+  "n_sarvey": 315,
+  "stamps_peak_mean_ref": 0.66,
+  "sarvey_peak": 0.31,
+  "stamps_median_in_area_mean_ref": 0.46,
+  "stamps_sd_in_area": 0.57,
+  "sarvey_median_in_area": 0.16,
+  "sarvey_sd_in_area": 0.71,
+  "sarvey_share_in_peak_bins": 0.28,
+  "sarvey_share_in_peak_bins_crop": 0.15
+ },
+ "T132_egms25": {
+  "site": "pln",
+  "stamps_product": "pln_T132_egms25_px125x500",
+  "sarvey_product": "T132_egms25_crop125_dam_apson_p90_net3_pl",
+  "ref_centre_lonlat": [
+   3.052961,
+   43.020149
+  ],
+  "ref_radius_m": 150.0,
+  "quay_distance_m": 749.0,
+  "n_stamps": 34,
+  "n_sarvey": 262,
+  "stamps_peak_mean_ref": 0.04,
+  "sarvey_peak": -0.1,
+  "stamps_median_in_area_mean_ref": 0.13,
+  "stamps_sd_in_area": 0.39,
+  "sarvey_median_in_area": -0.05,
+  "sarvey_sd_in_area": 0.43,
+  "sarvey_share_in_peak_bins": 0.45,
+  "sarvey_share_in_peak_bins_crop": 0.26
+ },
+ "T147_egms25": {
+  "site": "ferrol",
+  "stamps_product": "ferrol_T147_egms25_px125x500",
+  "sarvey_product": "T147_egms25_crop125_dam_apson_p90_net3_pl",
+  "ref_centre_lonlat": [
+   -8.321826,
+   43.470188
+  ],
+  "ref_radius_m": 150.0,
+  "quay_distance_m": 375.0,
+  "n_stamps": 43,
+  "n_sarvey": 146,
+  "stamps_peak_mean_ref": 0.07,
+  "sarvey_peak": 0.12,
+  "stamps_median_in_area_mean_ref": -0.21,
+  "stamps_sd_in_area": 0.29,
+  "sarvey_median_in_area": -0.08,
+  "sarvey_sd_in_area": 0.5,
+  "sarvey_share_in_peak_bins": 0.25,
+  "sarvey_share_in_peak_bins_crop": 0.16
+ }
+}

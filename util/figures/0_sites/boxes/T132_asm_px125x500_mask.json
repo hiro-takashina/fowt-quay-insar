@@ -1,0 +1,46 @@
+{
+  "tag": "T132_asm",
+  "case": "px125x500",
+  "description": "125 x 500 px radar box on the quay",
+  "polygon": {
+    "shape": "radar-grid box",
+    "box_rows_cols_inclusive": [
+      751,
+      875,
+      14443,
+      14942
+    ],
+    "source": "/mnt/c/Users/hiriyukt/Documents/02_InSAR/05_processed_outputs/parameter_assessment/aoi1k/px125x500_outlines.json",
+    "side_m": [
+      1721.905552398668,
+      1662.0176452616531
+    ],
+    "bbox_m": [
+      1721.905552398668,
+      1662.0176452616531
+    ]
+  },
+  "grid": [
+    1517,
+    25024
+  ],
+  "kept_px_full": 62500,
+  "kept_px_miaplpy": 62500,
+  "outside_miaplpy_box": 0,
+  "miaplpy_window_y0y1x0x1": [
+    642,
+    988,
+    13948,
+    15343
+  ],
+  "max_abs_dlat_deg": 0.0,
+  "max_abs_dlon_deg": 0.0,
+  "aoi_rows": [
+    751,
+    875
+  ],
+  "aoi_cols": [
+    14443,
+    14942
+  ]
+}
