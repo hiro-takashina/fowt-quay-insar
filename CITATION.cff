@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "fowt-quay-insar: Sentinel-1 InSAR monitoring of floating offshore wind assembly quays"
+abstract: "Input files, install scripts and figure code for the StaMPS and SARvey processing in the paper 'Spaceborne monitoring of quay structures during floating offshore wind turbine assembly'."
+type: software
+authors:
+  - family-names: Takashina
+    given-names: Hiroyuki
+    affiliation: "Department of Civil and Environmental Engineering, Norwegian University of Science and Technology, Trondheim, Norway"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/hiro-takashina/fowt-quay-insar"
+keywords:
+  - InSAR
+  - Sentinel-1
+  - StaMPS
+  - SARvey
+  - floating offshore wind
+  - quay monitoring
