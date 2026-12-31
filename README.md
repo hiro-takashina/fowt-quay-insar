@@ -1,5 +1,7 @@
 # Inputs for the WES quay monitoring paper
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25819903.svg)](https://doi.org/10.5281/zenodo.25819903)
+
 ```
 0_install/      conda environments (insar, s1burst) and the StaMPS build
 1_input/        download_bursts.py (ASF) -> isce/ (ISCE2 topsStack)
